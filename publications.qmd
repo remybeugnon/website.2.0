@@ -1,0 +1,105 @@
+---
+title: "Publications"
+---
+
+## Publications
+
+::: {.pub-app}
+<iframe src="https://remy-beugnon.shinyapps.io/app-publications/" width="100%" height="800px" frameborder="0" allowfullscreen></iframe>
+:::
+
+
+Below is the full list of my publications from the [Zotero Projects collection](https://www.zotero.org/groups/6780481/remy-beugnon/collections/), grouped by project in the same order as the [Projects pages](projects/projects.qmd).
+
+# [Microclimate research](projects/MicroclimateResearch.qmd)
+
+## Articles
+
+1. **Climate Change Experienced by Life on Earth—Drivers and Mechanisms of Future Trends in Microclimates** — Greiser et al. (2026). *Global Change Biology*. [DOI: 10.1111/gcb.71140](https://doi.org/10.1111/gcb.71140)
+2. **Average, variability, and extremes: A framework to quantify microclimate temperature modulation** — Grooss et al. (2026). *EcoEvoRxiv*. [Link](https://ecoevorxiv.org/repository/view/12327/)
+3. **Climate change experienced by life on Earth - drivers and mechanisms of future trends in microclimates** (preprint) — Greiser et al. (2025). *Zenodo*. [DOI: 10.5281/zenodo.18057138](https://doi.org/10.5281/zenodo.18057138)
+4. **Ten practical guidelines for microclimate research in terrestrial ecosystems** — De Frenne et al. (2025). *Methods in Ecology and Evolution*. [DOI: 10.1111/2041-210X.14476](https://doi.org/10.1111/2041-210X.14476)
+5. **Microclimate, an important part of ecology and biogeography** — Kemppinen et al. (2024). *Global Ecology and Biogeography*. [DOI: 10.1111/geb.13834](https://doi.org/10.1111/geb.13834)
+6. **Microclimate modulation: An overlooked mechanism influencing the impact of plant diversity on ecosystem functioning** — Beugnon et al. (2024). *Global Change Biology*. [DOI: 10.1111/gcb.17214](https://doi.org/10.1111/gcb.17214)
+7. **Diverse forests are cool: Promoting diverse forests to mitigate carbon emissions and climate change** — Beugnon et al. (2021). *Journal of Sustainable Agriculture and Environment*. [DOI: 10.1002/sae2.12005](https://doi.org/10.1002/sae2.12005)
+
+## Code
+
+1. **Beugnon-et-al-2024-GCB_Climate-modulation-an-overlooked-mechanism** (2024). *Zenodo*. [DOI: 10.5281/ZENODO.10686528](https://doi.org/10.5281/ZENODO.10686528)
+
+# [TreeDi](projects/TreeDi.qmd)
+
+## Articles
+
+1. **Multitrophic interaction networks mediate biodiversity effects on ecosystem multifunctionality** — Albert et al. (2026). *Nature Communications*. [DOI: 10.1038/s41467-026-75046-0](https://doi.org/10.1038/s41467-026-75046-0)
+2. **Multitrophic interaction networks mediate biodiversity effects on ecosystem multifunctionality** (preprint) — Albert et al. (2026). *bioRxiv*. [DOI: 10.64898/2026.06.15.732252](https://doi.org/10.64898/2026.06.15.732252)
+3. **Tree Diversity Increases Forest Temperature Buffering via Enhancing Canopy Density and Structural Diversity** — Schnabel et al. (2025). *Ecology Letters*. [DOI: 10.1111/ele.70096](https://doi.org/10.1111/ele.70096)
+4. **Influence of tree mycorrhizal type, tree species identity, and diversity on forest root-associated mycobiomes** — Singavarapu et al. (2024). *New Phytologist*. [DOI: 10.1111/nph.19722](https://doi.org/10.1111/nph.19722)
+5. **Tree species diversity modulates the effects of fungal pathogens on litter decomposition: evidences from an incubation experiment** — Guo et al. (2024). *Plant and Soil*. [DOI: 10.1007/s11104-024-06780-x](https://doi.org/10.1007/s11104-024-06780-x)
+6. **The spatial distribution of tree–tree interaction effects on soil microbial biomass and respiration** — Christel et al. (2024). *Ecology and Evolution*. [DOI: 10.1002/ece3.11530](https://doi.org/10.1002/ece3.11530)
+7. **Tree diversity increases forest temperature buffering** (preprint) — Schnabel et al. (2023). *bioRxiv*. [DOI: 10.1101/2023.09.11.556807](https://doi.org/10.1101/2023.09.11.556807)
+8. **Tree diversity effects on litter decomposition are mediated by litterfall and microbial processes** — Beugnon et al. (2023). *Oikos*. [DOI: 10.1111/oik.09751](https://doi.org/10.1111/oik.09751)
+9. **Functional Potential of Soil Microbial Communities and Their Subcommunities Varies with Tree Mycorrhizal Type and Tree Diversity** — Singavarapu et al. (2023). *Microbiology Spectrum*. [DOI: 10.1128/spectrum.04578-22](https://doi.org/10.1128/spectrum.04578-22)
+10. **Abiotic and biotic drivers of tree trait effects on soil microbial biomass and soil carbon concentration** — Beugnon et al. (2023). *Ecological Monographs*. [DOI: 10.1002/ecm.1563](https://doi.org/10.1002/ecm.1563)
+11. **Tree diversity and soil chemical properties drive the linkages between soil microbial community and ecosystem functioning** — Beugnon et al. (2021). *ISME Communications*. [DOI: 10.1038/s43705-021-00040-0](https://doi.org/10.1038/s43705-021-00040-0)
+12. **Tree mycorrhizal type and tree diversity shape the forest soil microbiota** — Singavarapu et al. (2021). *Environmental Microbiology*. [DOI: 10.1111/1462-2920.15690](https://doi.org/10.1111/1462-2920.15690)
+
+## Code
+
+1. **Schnabel-Beugnon-Yang-et-al_tree-diversity-temperature-buffering** (2025). *Zenodo*. [DOI: 10.5281/ZENODO.13626945](https://doi.org/10.5281/ZENODO.13626945)
+2. **Beugnon-et-al-2023-Oikos** (2023). *Zenodo*. [DOI: 10.5281/ZENODO.8039140](https://doi.org/10.5281/ZENODO.8039140)
+3. **Beugnon-et-al-2021_Soil-carbon-and-microbial-biomass-drivers** (2022). *Zenodo*. [DOI: 10.5281/zenodo.7225739](https://doi.org/10.5281/zenodo.7225739)
+
+## Data
+
+1. **Abiotic and biotic drivers of tree trait effects on soil microbial biomass and soil carbon concentration** — Beugnon et al. (2022). *Dryad*. [DOI: 10.5061/DRYAD.PVMCVDNQC](https://doi.org/10.5061/DRYAD.PVMCVDNQC)
+
+# [SciComm](SoilBiodiversity.qmd)
+
+## Articles
+
+1. **Communicating soil biodiversity research to kids around the world** — Beugnon et al. (2024). *Soil Organisms*. [DOI: 10.25674/413](https://doi.org/10.25674/413)
+2. **Diverse Forests Store More Carbon Than Monocultures** — Sidik (2023). *Eos*. [Link](http://eos.org/articles/diverse-forests-store-more-carbon-than-monocultures)
+3. **Cover Image** — Beugnon (2023). *Ecological Monographs*. [DOI: 10.1002/ecm.1535](https://doi.org/10.1002/ecm.1535)
+4. **SOIL BIODIVERSITY** — Beugnon et al. (2022). *Frontiers for Young Minds*. [Link](https://www.frontiersin.org/research-topics/11796/pdf)
+
+# Articles
+
+1. **Climate Change Experienced by Life on Earth—Drivers and Mechanisms of Future Trends in Microclimates** — Greiser et al. (2026). *Global Change Biology*. [DOI: 10.1111/gcb.71140](https://doi.org/10.1111/gcb.71140)
+2. **Multitrophic interaction networks mediate biodiversity effects on ecosystem multifunctionality** — Albert et al. (2026). *Nature Communications*. [DOI: 10.1038/s41467-026-75046-0](https://doi.org/10.1038/s41467-026-75046-0)
+3. **Multitrophic interaction networks mediate biodiversity effects on ecosystem multifunctionality** (preprint) — Albert et al. (2026). *bioRxiv*. [DOI: 10.64898/2026.06.15.732252](https://doi.org/10.64898/2026.06.15.732252)
+4. **Average, variability, and extremes: A framework to quantify microclimate temperature modulation** — Grooss et al. (2026). *EcoEvoRxiv*. [Link](https://ecoevorxiv.org/repository/view/12327/)
+5. **Effects of tree diversity and mycorrhizal type on the spatio-temporal variability of leaf litter production and quality in temperate forests** — Bönisch et al. (2026). *Journal of Ecology*. [DOI: 10.1111/1365-2745.70315](https://doi.org/10.1111/1365-2745.70315)
+6. **Climate change experienced by life on Earth - drivers and mechanisms of future trends in microclimates** (preprint) — Greiser et al. (2025). *Zenodo*. [DOI: 10.5281/zenodo.18057138](https://doi.org/10.5281/zenodo.18057138)
+7. **Improving forest ecosystem functions by optimizing tree species spatial arrangement** — Beugnon et al. (2025). *Nature Communications*. [DOI: 10.1038/s41467-025-61389-7](https://doi.org/10.1038/s41467-025-61389-7)
+8. **Ten practical guidelines for microclimate research in terrestrial ecosystems** — De Frenne et al. (2025). *Methods in Ecology and Evolution*. [DOI: 10.1111/2041-210X.14476](https://doi.org/10.1111/2041-210X.14476)
+9. **Communicating soil biodiversity research to kids around the world** — Beugnon et al. (2024). *Soil Organisms*. [DOI: 10.25674/413](https://doi.org/10.25674/413)
+10. **Microclimate, an important part of ecology and biogeography** — Kemppinen et al. (2024). *Global Ecology and Biogeography*. [DOI: 10.1111/geb.13834](https://doi.org/10.1111/geb.13834)
+11. **Microclimate modulation: An overlooked mechanism influencing the impact of plant diversity on ecosystem functioning** — Beugnon et al. (2024). *Global Change Biology*. [DOI: 10.1111/gcb.17214](https://doi.org/10.1111/gcb.17214)
+12. **A belowground perspective on the nexus between biodiversity change, climate change, and human well-being** — Eisenhauer et al. (2024). *Journal of Sustainable Agriculture and Environment*. [DOI: 10.1002/sae2.12108](https://doi.org/10.1002/sae2.12108)
+13. **Abiotic and biotic drivers of tree trait effects on soil microbial biomass and soil carbon concentration** — Beugnon et al. (2023). *Ecological Monographs*. [DOI: 10.1002/ecm.1563](https://doi.org/10.1002/ecm.1563)
+14. **Climate change and cropland management compromise soil integrity and multifunctionality** — Sünnemann et al. (2023). *Communications Earth & Environment*. [DOI: 10.1038/s43247-023-01047-2](https://doi.org/10.1038/s43247-023-01047-2)
+15. **Improving forest ecosystem functions by optimizing tree species spatial arrangement** (preprint) — Beugnon et al. (2023). *bioRxiv*. [DOI: 10.1101/2023.10.23.563583](https://doi.org/10.1101/2023.10.23.563583)
+16. **COVID-19 alters human microbiomes: a meta-analysis** — Reuben et al. (2023). *Frontiers in Cellular and Infection Microbiology*. [DOI: 10.3389/fcimb.2023.1211348](https://doi.org/10.3389/fcimb.2023.1211348)
+17. **Combining two genetic sexing strains allows sorting of non-transgenic males for Aedes genetic control** — Lutrat et al. (2023). *Communications Biology*. [DOI: 10.1038/s42003-023-05030-7](https://doi.org/10.1038/s42003-023-05030-7)
+18. **Functional Potential of Soil Microbial Communities and Their Subcommunities Varies with Tree Mycorrhizal Type and Tree Diversity** — Singavarapu et al. (2023). *Microbiology Spectrum*. [DOI: 10.1128/spectrum.04578-22](https://doi.org/10.1128/spectrum.04578-22)
+19. **Frontiers in soil ecology—Insights from the World Biodiversity Forum 2022** — Eisenhauer et al. (2022). *Journal of Sustainable Agriculture and Environment*. [DOI: 10.1002/sae2.12031](https://doi.org/10.1002/sae2.12031)
+20. **SOIL BIODIVERSITY** — Beugnon et al. (2022). *Frontiers for Young Minds*. [Link](https://www.frontiersin.org/research-topics/11796/pdf)
+21. **Diverse forests are cool: Promoting diverse forests to mitigate carbon emissions and climate change** — Beugnon et al. (2021). *Journal of Sustainable Agriculture and Environment*. [DOI: 10.1002/sae2.12005](https://doi.org/10.1002/sae2.12005)
+22. **Do Invasive Earthworms Affect the Functional Traits of Native Plants?** — Thouvenot et al. (2021). *Frontiers in Plant Science*. [DOI: 10.3389/fpls.2021.627573](https://doi.org/10.3389/fpls.2021.627573)
+23. **Global data on earthworm abundance, biomass, diversity and corresponding environmental properties** — Phillips et al. (2021). *Scientific Data*. [DOI: 10.1038/s41597-021-00912-z](https://doi.org/10.1038/s41597-021-00912-z)
+24. **Plant functional trait identity and diversity effects on soil meso- and macrofauna in an experimental grassland** — Beugnon et al. (2019). *Advances in Ecological Research*. [DOI: 10.1016/bs.aecr.2019.06.004](https://doi.org/10.1016/bs.aecr.2019.06.004)
+
+# Code
+
+1. **Schnabel-Beugnon-Yang-et-al_tree-diversity-temperature-buffering** (2025). *Zenodo*. [DOI: 10.5281/ZENODO.13626945](https://doi.org/10.5281/ZENODO.13626945)
+2. **Beugnon-et-al-2024-GCB_Climate-modulation-an-overlooked-mechanism** (2024). *Zenodo*. [DOI: 10.5281/ZENODO.10686528](https://doi.org/10.5281/ZENODO.10686528)
+3. **Suennemann-et-al-2023_Multifunctionality** (2023). *Zenodo*. [DOI: 10.5281/ZENODO.8386710](https://doi.org/10.5281/ZENODO.8386710)
+4. **Beugnon-et-al-2023-Oikos** (2023). *Zenodo*. [DOI: 10.5281/ZENODO.8039140](https://doi.org/10.5281/ZENODO.8039140)
+5. **Lutrat-et-al_2023_GSS** (2023). *Zenodo*. [DOI: 10.5281/ZENODO.8032932](https://doi.org/10.5281/ZENODO.8032932)
+6. **Beugnon-et-al-2021_Soil-carbon-and-microbial-biomass-drivers** (2022). *Zenodo*. [DOI: 10.5281/zenodo.7225739](https://doi.org/10.5281/zenodo.7225739)
+
+# Data
+
+1. **Sustainable land use enhances soil microbial respiration responses to experimental heat stress** — Beugnon et al. (2025). *Dryad*. [DOI: 10.5061/DRYAD.F4QRFJ76N](https://doi.org/10.5061/DRYAD.F4QRFJ76N)
+2. **Abiotic and biotic drivers of tree trait effects on soil microbial biomass and soil carbon concentration** — Beugnon et al. (2022). *Dryad*. [DOI: 10.5061/DRYAD.PVMCVDNQC](https://doi.org/10.5061/DRYAD.PVMCVDNQC)

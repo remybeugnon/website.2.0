@@ -1,0 +1,20 @@
+---
+title: "Teaching & Outreach"
+---
+
+## Teaching & Outreach
+
+Information about your teaching activities and outreach efforts goes here.
+
+### Outreach
+
+::: {.cards}
+
+::: {.card}
+### [Soil Biodiversity Collection](SoilBiodiversity.qmd)
+**Soil Biodiversity outreach**
+
+*Frontiers for Young Minds* eBook featuring 33 articles by 50 scientists, translated into 22+ languages, to share soil biodiversity science with the next generations.
+:::
+
+:::

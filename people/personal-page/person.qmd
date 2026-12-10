@@ -1,0 +1,28 @@
+---
+title: "Person"
+---
+
+::: {.hero}
+## Name
+
+### Affiliation 1
+
+### Affiliation 2
+
+::: {.hero-icons}
+<a href="mailto:email@example.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+<a href="https://scholar.google.com/" aria-label="Google Scholar"><i class="bi bi-mortarboard-fill"></i></a>
+<a href="https://github.com/" aria-label="GitHub"><i class="bi bi-github"></i></a>
+<a href="https://orcid.org/" aria-label="ORCID"><i class="bi bi-person-badge-fill"></i></a>
+:::
+:::
+
+## About
+
+Short bio goes here.
+
+## Publications
+
+See the [publications page](../../publications.qmd).
+
+[← Back to People](../people.qmd)

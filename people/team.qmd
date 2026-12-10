@@ -1,0 +1,9 @@
+---
+title: "Team"
+---
+
+## Team
+
+Current members of the group.
+
+[← Back to People](people.qmd)

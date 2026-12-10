@@ -1,0 +1,20 @@
+---
+title: "Georg Haehn"
+---
+
+::: {.hero}
+## Georg Haehn
+
+### Martin-Luther-Universität Halle-Wittenberg
+
+### German Center for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig
+
+::: {.hero-icons}
+:::
+:::
+
+**BSc. Student**
+
+## About
+
+[← Back to Alumni](../alumni.qmd)

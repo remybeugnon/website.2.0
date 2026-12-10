@@ -1,0 +1,20 @@
+---
+title: "Henriette Christel"
+---
+
+::: {.hero}
+## Henriette Christel
+
+### Martin-Luther-University Halle-Wittenberg
+
+### German Center for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig
+
+::: {.hero-icons}
+:::
+:::
+
+**MSc. student**
+
+## About
+
+[← Back to Alumni](../alumni.qmd)

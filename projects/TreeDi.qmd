@@ -1,0 +1,24 @@
+---
+title: "TreeDi"
+---
+
+## TreeDì – 林地 – Tree Diversity Interactions (GRK 2324)
+
+International Research Training Group funded by the Deutsche Forschungsgemeinschaft (DFG) and the University of Chinese Academy of Sciences (UCAS). Source: [iDiv TreeDì](https://www.idiv.de/career/associated-graduate-programmes/treedi/).
+
+Biodiversity-Ecosystem-Functioning (BEF) research in forests has become a vibrant field of research in the last decade. The aim of TreeDì – 林地 (lín dì, forest land) is to understand how tree-tree interactions in local neighbourhoods of varying diversity translate into the observed positive tree species richness effects on key ecosystem functions at the community scale. Tree-tree interactions range from above- and belowground competition to resource use complementarity and facilitation. In-depth knowledge of each interaction type and interdisciplinary teamwork are essential to understand the underlying processes. All research projects are carried out on the BEF-China platform in subtropical China, the largest forest BEF experiment worldwide.
+
+### Network of excellence
+
+By bringing together experts and doctoral researchers from leading research institutions in Germany and China, TreeDì creates a stimulating network of excellence. TreeDì features an international qualification programme involving an intensive Chinese-German cultural exchange during a 6-month research visit in the partners' countries, a joint PhD advisory committee (PAC) composed of Chinese and German experts, and unique opportunities to meet, study and discuss with figureheads in biodiversity research.
+
+### Coordination
+
+- Prof. Helge Bruelheide (iDiv)
+- Dr Stefan Trogisch (MLU Coordinator iDiv, Coordinator TreeDì)
+
+### Funding
+
+DFG (GRK 2324) and University of Chinese Academy of Sciences (UCAS).
+
+[← Back to Projects](projects.qmd)

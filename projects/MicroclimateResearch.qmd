@@ -1,0 +1,15 @@
+---
+title: "Microclimate research"
+---
+
+## Microclimate research
+
+This project explores how microclimate operates as a driver of ecological and biogeographic processes, and how plant diversity modulates microclimatic conditions below the canopy.
+
+### Objectives
+
+- Quantify microclimate buffering by forest structure and diversity
+- Develop practical guidelines and databases for microclimate research (e.g., MEB network, Microclimate Database)
+- Link microclimate modulation to biodiversity-ecosystem functioning relationships
+
+[← Back to Projects](projects.qmd)

@@ -1,0 +1,18 @@
+---
+title: "Laura Deloffre"
+---
+
+::: {.hero}
+## Laura Deloffre
+
+### Centre d'Ecologie Fonctionnelle et Evolutive (CEFE), CNRS
+
+::: {.hero-icons}
+:::
+:::
+
+**Student**
+
+## About
+
+[← Back to Alumni](../alumni.qmd)

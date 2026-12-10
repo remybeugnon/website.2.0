@@ -1,0 +1,68 @@
+---
+title: "Alumni"
+---
+
+## Alumni
+
+::: {.cards}
+
+::: {.card}
+### [Anika Walter](personal-page/anika-walter.qmd)
+**Martin-Luther-University Halle-Wittenberg**
+
+**German Center for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig**
+
+Student
+:::
+
+::: {.card}
+### [Aurore Moulin](personal-page/aurore-moulin.qmd)
+**Montpellier University**
+
+**Centre d'Ecologie Fonctionnelle et Evolutive (CEFE), CNRS**
+
+Student
+:::
+
+::: {.card}
+### [Georg Haehn](personal-page/georg-haehn.qmd)
+**Martin-Luther-Universität Halle-Wittenberg**
+
+**German Center for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig**
+
+BSc. Student
+:::
+
+::: {.card}
+### [Henriette Christel](personal-page/henriette-christel.qmd)
+**Martin-Luther-University Halle-Wittenberg**
+
+**German Center for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig**
+
+MSc. student
+:::
+
+::: {.card}
+### [Laura Deloffre](personal-page/laura-deloffre.qmd)
+**Centre d'Ecologie Fonctionnelle et Evolutive (CEFE), CNRS**
+
+Student
+:::
+
+::: {.card}
+### [Lucas Rey Torrecillas](personal-page/lucas-rey-torrecillas.qmd)
+**Centre d'Ecologie Fonctionnelle et Evolutive (CEFE), CNRS**
+
+Student
+:::
+
+::: {.card}
+### [Nolwenn Le-Guyader](personal-page/nolwenn-le-guyader.qmd)
+**Centre d'Ecologie Fonctionnelle et Evolutive (CEFE), CNRS**
+
+Student
+:::
+
+:::
+
+[← Back to People](people.qmd)

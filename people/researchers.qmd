@@ -1,0 +1,18 @@
+---
+title: "Researchers"
+---
+
+## Researchers
+
+::: {.cards}
+
+::: {.card}
+### [Rémy Beugnon](personal-page/remy-beugnon.qmd)
+**Centre d'Ecologie Fonctionnelle et Evolutive (CEFE), CNRS**
+
+**German Center for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig**
+:::
+
+:::
+
+[← Back to People](people.qmd)

@@ -1,0 +1,30 @@
+---
+title: "Rémy Beugnon"
+---
+
+::: {.hero}
+## Rémy Beugnon
+
+### Centre d'Ecologie Fonctionnelle et Evolutive (CEFE), CNRS
+
+### German Center for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig
+
+::: {.hero-icons}
+<a href="mailto:remy.beugnon@cefe.cnrs.fr" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+<a href="https://scholar.google.de/citations?user=fEd4WGYAAAAJ&hl=en" aria-label="Google Scholar"><i class="bi bi-mortarboard-fill"></i></a>
+<a href="https://github.com/remybeugnon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+<a href="https://orcid.org/0000-0003-2457-5688" aria-label="ORCID"><i class="bi bi-person-badge-fill"></i></a>
+<a href="https://publons.com/researcher/3282453/remy-beugnon/" aria-label="Publons"><i class="bi bi-award-fill"></i></a>
+<a href="https://hal.science/remy-beugnon" aria-label="IdHAL"><i class="bi bi-journal-text"></i></a>
+:::
+:::
+
+## About
+
+My research lies at the intersection of biodiversity, microclimate, and ecosystem functioning, with a particular focus on how plant diversity modulates microclimate and, in turn, shapes forest carbon dynamics.
+
+## Publications
+
+See the [publications page](../../publications.qmd).
+
+[← Back to Researchers](../researchers.qmd)

@@ -1,0 +1,20 @@
+---
+title: "Anika Walter"
+---
+
+::: {.hero}
+## Anika Walter
+
+### Martin-Luther-University Halle-Wittenberg
+
+### German Center for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig
+
+::: {.hero-icons}
+:::
+:::
+
+**Student**
+
+## About
+
+[← Back to Alumni](../alumni.qmd)

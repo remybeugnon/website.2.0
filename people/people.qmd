@@ -1,0 +1,19 @@
+---
+title: "People"
+---
+
+## People
+
+::: {.cards}
+
+::: {.card}
+### [Researchers](researchers.qmd)
+Current researchers.
+:::
+
+::: {.card}
+### [Alumni](alumni.qmd)
+Former students and group members.
+:::
+
+:::

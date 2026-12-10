@@ -1,0 +1,39 @@
+---
+title: "Projects"
+---
+
+## Research Projects
+
+Here is an overview of my main research projects. Click on a project to learn more.
+
+::: {.cards}
+
+::: {.card}
+### [BioMiCaD](BioMiCaD.qmd)
+**Biodiversity - Microclimate - Ecosystem Functioning (BM-E-F) nexus**
+
+Linking diversity, microclimate and ecosystem functioning. ERC StG - BioMiCaD.
+:::
+
+::: {.card}
+### [ESCOOLA](ESCOOLA.qmd)
+**Greening schoolyards in Montpellier**
+
+Unsealing and revegetation of schoolyards: microclimate, biodiversity, and effects on pupils (LLUNAM Living Lab).
+:::
+
+::: {.card}
+### [Microclimate research](MicroclimateResearch.qmd)
+**Microclimate as a driver of ecological processes**
+
+How plant diversity modulates understory microclimates and their role in ecosystem functioning.
+:::
+
+::: {.card}
+### [TreeDi](TreeDi.qmd)
+**Tree diversity interactions in subtropical forests**
+
+The role of tree-tree interactions in local neighbourhoods.
+:::
+
+:::

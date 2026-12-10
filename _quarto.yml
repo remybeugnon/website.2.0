@@ -1,0 +1,32 @@
+project:
+  type: website
+
+website:
+  title: "Rémy Beugnon"
+  navbar:
+    left:
+      - text: Projects
+        menu:
+          - projects/projects.qmd
+          - projects/BioMiCaD.qmd
+          - projects/ESCOOLA.qmd
+          - projects/MicroclimateResearch.qmd
+          - projects/TreeDi.qmd
+      - publications.qmd
+      - teaching.qmd
+      - text: People
+        menu:
+          - people/people.qmd
+          - people/researchers.qmd
+          - people/alumni.qmd
+      - href: about.qmd
+        text: Contact
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+
+

@@ -1,0 +1,33 @@
+---
+title: "Contact"
+---
+
+## Contact
+
+::: {.contact-list}
+
+::: {.contact-item}
+<i class="bi bi-envelope-fill"></i> [remy.beugnon@cefe.cnrs.fr](mailto:remy.beugnon@cefe.cnrs.fr)
+:::
+
+::: {.contact-item}
+<i class="bi bi-mortarboard-fill"></i> [Google Scholar](https://scholar.google.de/citations?user=fEd4WGYAAAAJ&hl=en)
+:::
+
+::: {.contact-item}
+<i class="bi bi-github"></i> [GitHub](https://github.com/remybeugnon)
+:::
+
+::: {.contact-item}
+<i class="bi bi-person-badge-fill"></i> [ORCID](https://orcid.org/0000-0003-2457-5688)
+:::
+
+::: {.contact-item}
+<i class="bi bi-award-fill"></i> [Publons](https://publons.com/researcher/3282453/remy-beugnon/)
+:::
+
+::: {.contact-item}
+<i class="bi bi-journal-text"></i> [IdHAL](https://hal.science/remy-beugnon)
+:::
+
+:::

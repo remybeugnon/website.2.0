@@ -1,0 +1,35 @@
+---
+title: "ESCOOLA"
+---
+
+## ESCOOLA — an umbrella project on greening schoolyards
+
+ESCOOLA is an umbrella project incubated by the [LLUNAM Living Lab](https://www.pepr-solubiod.fr/projets/reseau-living-labs/llunam/) (PEPR SOLU-BIOD) on the Montpellier urban area. It studies Nature-based Solutions applied to schoolyards ("cours d'école"): soil unsealing (désimperméabilisation) and revegetation, within the City of Montpellier's Plan Écoles 2030 ("cours aventure"): their effects on microclimate, biodiversity, ecosystem functioning, and on pupils' well-being and health.
+
+ESCOOLA brings together a set of connected sub-projects:
+
+### JT-ESCOOLA (ExposUM, Université de Montpellier, 2027-2028)
+
+Junior Team funded by the ExposUM institute (France 2030 / Région Occitanie), led by Rémy Beugnon (CEFE), 30 k€, 18 months. 
+
+Objective: quantify the impact of Nature-based Solutions on the environmental **exposome** in schoolyards and the consequences for children's health, through a transdisciplinary approach combining microclimate, plant physiology, vector risk, environmental psychology, data science and science mediation (6 internships, 4 "exposome–health nexus" workshops). 
+
+Partners: MIVEGEC, TETIS, Ville de Montpellier.
+
+### ESCOOLA OCCITANAS (BiodivOc, 2026–2029)
+
+ESCOOLA OCCITANAS project coordinated by Benoit Pujol (36 months, 220 k€). "Renaturation of urban space (unsealing and greening) in schoolyards of Occitanie: what effect on biodiversity and ecosystem functioning?" 18 greening schoolyards across Montpellier, Carcassonne and Toulouse. Six objectives: soil biodiversity (earthworms, ants), plant adaptation to heat extremes, plant–pollinator networks, ecosystem dynamics, urban thermal comfort (microclimate sensor networks), and public awareness. 
+
+Partners: CEFE, CRIOBE, CRBE
+
+### VECGETO — RIVOC innovative project (2026–2028)
+
+VECGETO project is coordinated by Thierry Lefèvre (MIVEGEC, IRD) and Rémy Beugnon (CEFE) in collaboration with Altopictus, Virginia Tech and IRBA Marseille. The project aims to test the raltionships between greening and trophic interactions of the tiger mosquito using the ESCOOLA school netwerk. VECGETO characterizes how revegetation affects mosquito (*Aedes albopictus*) feeding interactions and vector-risk indicators, using innovative non-invasive molecular xenomonitoring of mosquito excreta (vertebrate blood meals, plant sugar meals, arboviruses and plant viruses).
+
+### Outreach
+
+#### Related prior the project: 
+
+- *Le dessous de ma cour aventure*: a science comic telling the hidden life under our feet, produced with the City of Montpellier.
+
+[← Back to Projects](projects.qmd)
